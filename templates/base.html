@@ -15,17 +15,31 @@
         "@type": "Organization",
         "@id": "https://www.aircooltechservices.com/#organization",
         "name": "Air Cool Tech Services",
+        "alternateName": "Aircool Tech Services",
         "url": "https://www.aircooltechservices.com/",
-        "description": "Doorstep air conditioner repair, servicing, installation and maintenance enquiries, along with home appliance repair services.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.aircooltechservices.com/static/images/logo/logo.webp"
+        },
+        "description": "Doorstep AC repair, AC servicing, AC gas charging, installation and home appliance repair services in Bengaluru, Noida and Rudrapur, India.",
+        "telephone": "+91-86308-72674",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-86308-72674",
+          "contactType": "customer service",
+          "availableLanguage": ["English", "Hindi"],
+          "url": "https://www.aircooltechservices.com/contact"
+        },
         "areaServed": [
-          { "@type": "City", "name": "Bengaluru" },
-          { "@type": "City", "name": "Noida" },
-          { "@type": "City", "name": "Rudrapur" }
+          { "@type": "City", "name": "Bengaluru", "address": { "@type": "PostalAddress", "addressRegion": "Karnataka", "addressCountry": "IN" } },
+          { "@type": "City", "name": "Noida", "address": { "@type": "PostalAddress", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" } },
+          { "@type": "City", "name": "Rudrapur", "address": { "@type": "PostalAddress", "addressRegion": "Uttarakhand", "addressCountry": "IN" } }
         ],
         "knowsAbout": [
           "Air conditioner repair",
-          "AC servicing and cleaning",
-          "AC gas leak inspection",
+          "AC servicing and deep cleaning",
+          "AC gas charging and gas leak inspection",
+          "Split AC and window AC repair",
           "Air conditioner installation and uninstallation",
           "Cassette air conditioning systems",
           "VRF and VRV air conditioning systems",
@@ -39,10 +53,66 @@
         "@id": "https://www.aircooltechservices.com/#website",
         "url": "https://www.aircooltechservices.com/",
         "name": "Air Cool Tech Services",
-        "publisher": {
-          "@id": "https://www.aircooltechservices.com/#organization"
-        },
+        "publisher": { "@id": "https://www.aircooltechservices.com/#organization" },
         "inLanguage": "en-IN"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.aircooltechservices.com/ac-repair#service",
+        "name": "AC Repair and Servicing",
+        "serviceType": ["AC repair", "AC servicing", "AC gas charging", "AC installation and uninstallation"],
+        "provider": { "@id": "https://www.aircooltechservices.com/#organization" },
+        "areaServed": [
+          { "@type": "City", "name": "Bengaluru" },
+          { "@type": "City", "name": "Noida" },
+          { "@type": "City", "name": "Rudrapur" }
+        ],
+        "url": "https://www.aircooltechservices.com/ac-repair"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.aircooltechservices.com/cassette-ac#service",
+        "name": "Cassette AC Service",
+        "serviceType": "Cassette AC repair, servicing and installation",
+        "provider": { "@id": "https://www.aircooltechservices.com/#organization" },
+        "areaServed": ["Bengaluru", "Noida", "Rudrapur"],
+        "url": "https://www.aircooltechservices.com/cassette-ac"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.aircooltechservices.com/vrf-ac#service",
+        "name": "VRF and VRV AC Service",
+        "serviceType": "VRF and VRV air conditioning system repair and service",
+        "provider": { "@id": "https://www.aircooltechservices.com/#organization" },
+        "areaServed": ["Bengaluru", "Noida", "Rudrapur"],
+        "url": "https://www.aircooltechservices.com/vrf-ac"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.aircooltechservices.com/fridge-repair#service",
+        "name": "Refrigerator Repair",
+        "serviceType": "Refrigerator and fridge repair",
+        "provider": { "@id": "https://www.aircooltechservices.com/#organization" },
+        "areaServed": ["Bengaluru", "Noida", "Rudrapur"],
+        "url": "https://www.aircooltechservices.com/fridge-repair"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.aircooltechservices.com/washing-machine#service",
+        "name": "Washing Machine Repair",
+        "serviceType": "Washing machine repair",
+        "provider": { "@id": "https://www.aircooltechservices.com/#organization" },
+        "areaServed": ["Bengaluru", "Noida", "Rudrapur"],
+        "url": "https://www.aircooltechservices.com/washing-machine"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.aircooltechservices.com/geyser-repair#service",
+        "name": "Geyser Repair",
+        "serviceType": "Geyser and water heater repair",
+        "provider": { "@id": "https://www.aircooltechservices.com/#organization" },
+        "areaServed": ["Bengaluru", "Noida", "Rudrapur"],
+        "url": "https://www.aircooltechservices.com/geyser-repair"
       }
     ]
   }
