@@ -81,7 +81,10 @@ def contact():
 
 @app.route('/robots.txt')
 def robots_txt():
-    content = """User-agent: *
+    content = """User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
 Allow: /
 
 Sitemap: https://www.aircooltechservices.com/sitemap.xml
